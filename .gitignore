@@ -1,0 +1,5 @@
+node_modules/
+dev-journal/
+out/
+*.log
+.DS_Store
